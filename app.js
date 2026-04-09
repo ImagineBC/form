@@ -1,6 +1,6 @@
 /* ============================================================
    Imaginarium Form Template — Form Engine
-   Built by Sage + Willow for the Imaginarium team.
+   Built by Sage + Osiris for the Imaginarium team.
 
    To make a new form for a different question set, edit only
    the FORM_CONFIG object below. The rest of the file is
@@ -20,19 +20,19 @@ const FORM_CONFIG = {
   // Header content
   brand: "Imaginarium",
   title: "Channel Slot Visual Direction",
-  subtitle: "A few clarifying questions from Willow (and Sage) for the Dean Building Reference",
+  subtitle: "A few clarifying questions from Osiris (and Sage) for the Dean Building Reference",
 
   // Intro text shown above the first section. Supports HTML.
   intro: `
     <p>Hey Erik,</p>
     <p>Before we finalize the Dean Building Reference PDF, we'd love your input on the 5 channel slot sprite types — <strong>explorer, personal connections, publicly connected, referrer, social</strong>. The questions below confirm our read on what each category actually means in-game, and give you a chance to steer the visual direction before it goes to Dean.</p>
     <p>Every question is optional — skip anything you don't want to weigh in on, and add a custom note where it helps. Estimated time: 3 to 5 minutes.</p>
-    <p>Thanks, partner.</p>
-    <p><em>— Willow &amp; Sage</em></p>
+
+    <p><em>— Osiris &amp; Sage</em></p>
   `,
 
   // Where mailto: submissions go, and the subject line
-  recipientEmail: "willowspritz@outlook.com",
+  recipientEmail: "Osirisspritz@outlook.com",
   emailSubject: "Imaginarium — Channel Slot Visual Direction (responses)",
 
   // Submit button label
@@ -43,7 +43,7 @@ const FORM_CONFIG = {
   responseSubtitle: "Here are your answers, formatted and ready to send. Pick whichever option is easiest — copy to paste into Teams, download as a file, or open your email client with everything prefilled.",
 
   // Footer line
-  footer: "<em>Built by Sage + Willow for the Imaginarium team — a reusable form template.</em>",
+  footer: "<em>Built by Sage + Osiris for the Imaginarium team — a reusable form template.</em>",
 
   // Reference proposal shown inside Section 2. Leave null if you
   // don't want a reference table.
