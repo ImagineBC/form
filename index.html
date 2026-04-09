@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A clarifying question form from the Imaginarium team.">
+  <meta name="theme-color" content="#1a2a47">
+  <title>Imaginarium — Channel Slot Visual Direction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <main class="form-wrapper" id="formWrapper">
+      <header class="form-header" id="formHeader"></header>
+      <form class="form-body" id="questionForm" novalidate></form>
+      <footer class="form-footer">
+        <p class="form-footer__text" id="footerText"></p>
+      </footer>
+    </main>
+
+    <section class="response-panel hidden" id="responsePanel" aria-hidden="true">
+      <header class="response-panel__header">
+        <p class="response-panel__brand">Thank you</p>
+        <h2 id="responseTitle">Your Responses</h2>
+        <p id="responseSubtitle"></p>
+      </header>
+      <div class="response-panel__body">
+        <pre class="response-output" id="responseOutput"></pre>
+      </div>
+      <div class="response-panel__actions">
+        <button type="button" class="btn btn-primary" id="copyBtn">Copy to Clipboard</button>
+        <button type="button" class="btn btn-secondary" id="downloadBtn">Download as Markdown</button>
+        <button type="button" class="btn btn-secondary" id="emailBtn">Send via Email</button>
+      </div>
+      <div class="response-panel__footer">
+        <button type="button" class="btn btn-ghost" id="editBtn">← Edit responses</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
